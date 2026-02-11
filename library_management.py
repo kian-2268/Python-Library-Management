@@ -38,7 +38,7 @@ def Main():
 
         while True:
             try:
-                year = input("Enter the publication year")
+                year = input("Enter the publication year: ")
                 break
             except ValueError:
                 print("Error: Please enter a valid(numbers only).")
@@ -68,3 +68,6 @@ def Main():
 
     except Exception as e:
         print("Error: ", e)
+
+if __name__ == "__main__":
+    Main()
